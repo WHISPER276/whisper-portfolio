@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whisper Creator Portfolio</title>
+<meta name="claude:search" content="A professional portfolio website for a Web3 content creator and ambassador known as Whisper. It lists experience with crypto brands, verified achievements, monthly reach figures with a bar chart, selected campaign work, bots and tools, services and contact links. Clean Swiss-style layout in black, white and signal red; also called a media kit, creator resume or one-pager.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a creator's professional media kit, calm and exact
+   IDEA a Swiss timetable / printed resume sheet: strict left edge, hanging dates, ruled rows
+   PICTURE the reach figures hanging large in the first screen, then a monthly reach chart
+   COLOUR white ground, black ink, signal red for what matters, one grey; night #0e0e0e
+   TYPE Archivo wide 800 for display + Archivo for text
+   LAYOUT laptop: wide left column of huge numerals beside text; phone: one column, title, figures, text */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#0e0e0e,#f2f2f2);--grey:light-dark(#6b6b6b,#a3a3a3);--line:light-dark(#e2e2e2,#2a2a2a);--soft:light-dark(#f5f5f5,#171717);--red:light-dark(#e4002b,#ff3b55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.sec{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:clamp(20px,4vw,64px);border-top:3px solid var(--ink);padding-top:22px}
+.sec .lead{color:var(--grey);margin-top:12px;font-size:16px;max-width:34ch}
+@media(max-width:820px){.sec{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;padding:12px 0}
+.nav{padding-inline:max(5vw,16px)}
+.logo{font-weight:800;font-stretch:112%;font-size:19px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:12px;height:12px;background:var(--red);display:block}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto}
+.links a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:6px;color:var(--grey)}
+.links a:hover,.links a:focus-visible{color:var(--ink);background:var(--soft);outline:none}
+@media(max-width:640px){.links .hide{display:none}.links a{padding:10px 8px}}
+</style>
+<nav class="nav"><div class="wrap">
+<a class="logo" href="#top"><i></i>Whisper</a>
+<div class="links"><a href="#experience">Experience</a><a href="#achievements" class="hide">Achievements</a><a href="#reach">Reach</a><a href="#work" class="hide">Work</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.hero h1{font-size:clamp(56px,10vw,128px);line-height:.92;letter-spacing:-.04em}
+.hero h1 span{color:var(--red)}
+.title{font-size:clamp(18px,2vw,22px);font-weight:700;margin-top:20px;max-width:30ch;line-height:1.35}
+.sum{color:var(--grey);margin-top:14px;max-width:52ch;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;font-weight:700;text-decoration:none;border:2px solid var(--ink);border-radius:4px;transition:background .15s,color .15s}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover,.btn:focus-visible{background:var(--red);border-color:var(--red);color:#fff;outline:none}
+.figs{border-top:3px solid var(--ink)}
+.fig{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.fig b{font-stretch:112%;font-weight:800;font-size:clamp(38px,5vw,60px);line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.fig:first-child b{color:var(--red)}
+.fig span{font-size:15px;color:var(--grey);line-height:1.35}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+<div>
+<h1>Whisper<span>.</span></h1>
+<p class="title">Web3 content creator and Injective Ambassador, based in Pakistan.</p>
+<p class="sum">I turn crypto products and onchain data into clear content for South Asian audiences in Roman Urdu and English, and I build the bots and data pages behind it.</p>
+<div class="cta">
+<a class="btn solid" href="#contact">Work with me</a>
+<a class="btn" href="https://x.com/Whisper__7" target="_blank" rel="noopener">View X profile</a>
+</div>
+</div>
+<div class="figs">
+<div class="fig"><b>317K</b><span>impressions on 180 Injective posts, Sep–Nov 2026</span></div>
+<div class="fig"><b>4,700+</b><span>followers on X</span></div>
+<div class="fig"><b>5</b><span>brands represented: Injective, Binance, Bitget Wallet, BingX, Xplabs</span></div>
+<div class="fig"><b>2+ yrs</b><span>in crypto, creating on X since 2024</span></div>
+</div>
+</div></header>
+
+<style>
+.tl{display:grid}
+.row{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row:first-child{padding-top:0}
+.when{font-weight:700;font-size:15px;white-space:nowrap}
+.when.now{color:var(--red)}
+.row h3{font-size:22px}
+.org{font-weight:600;color:var(--grey);margin-top:4px;font-size:15px}
+.row p{margin-top:8px;max-width:62ch}
+@media(max-width:520px){.row{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="band" id="experience" style="padding-top:0"><div class="wrap sec">
+<div><h2>Experience</h2><p class="lead">Ambassador and creator roles with crypto brands.</p></div>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.ach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-left:1px solid var(--line)}
+.a{padding:20px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.a:nth-child(-n+2){border-top:1px solid var(--line)}
+.a .k{font-stretch:112%;font-weight:800;font-size:30px;line-height:1;color:var(--red)}
+.a h3{font-size:18px;margin-top:10px;letter-spacing:-.01em}
+.a p{color:var(--grey);font-size:15px;margin-top:6px}
+@media(max-width:600px){.ach{grid-template-columns:1fr}.a:nth-child(2){border-top:0}}
+</style>
+<section class="band" id="achievements" style="padding-top:0"><div class="wrap sec">
+<div><h2>Achievements</h2><p class="lead">Verified from my posts and official announcements on X.</p></div>
+<div class="ach" id="ach"></div>
+</div></section>
+
+<style>
+.reach{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.chart h3{font-size:20px;letter-spacing:-.01em}
+.chart .k{font-size:14px;color:var(--grey);margin:4px 0 20px}
+.mrow{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:12px;align-items:center;margin-bottom:16px}
+.mrow .m{font-weight:700}
+.bars{display:grid;gap:5px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 5.6em;gap:10px;align-items:center}
+.bar i{display:block;height:18px;background:var(--red)}
+.bar.b i{background:var(--ink)}
+.bar em{font-style:normal;font-size:14px;font-weight:600;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--grey)}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;background:var(--red)}
+.legend span.b::before{background:var(--ink)}
+.kv{border-top:3px solid var(--ink)}
+.kv div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.kv span{color:var(--grey);font-size:15px}
+.kv b{font-weight:800;font-stretch:112%;font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.src{font-size:13px;color:var(--grey);margin-top:18px}
+@media(max-width:900px){.reach{grid-template-columns:1fr}}
+</style>
+<section class="band" id="reach" style="padding-top:0"><div class="wrap sec">
+<div><h2>Reach</h2><p class="lead">About 105K impressions a month on Injective content alone.</p></div>
+<div>
+<div class="reach">
+<div class="chart">
+<h3>Monthly reach, 2026</h3>
+<p class="k">Impressions and views by program</p>
+<div id="months"></div>
+<div class="legend"><span>Injective posts on X</span><span class="b">Binance creator program</span></div>
+</div>
+<div class="kv">
+<div><span>Average impressions per Injective post</span><b>1,763</b></div>
+<div><span>Best Injective post</span><b>6,865</b></div>
+<div><span>Binance program pieces (Aug–Oct)</span><b>29</b></div>
+<div><span>Binance program views (Aug–Oct)</span><b>74,341</b></div>
+<div><span>Avg. views per Binance X post, Aug → Oct</span><b>1,372 → 3,819</b></div>
+</div>
+</div>
+<p class="src">Source: my monthly post trackers (Injective, Sep–Nov) and Binance MENAP creator tracker (Aug–Oct). November Binance figures not yet logged.</p>
+</div>
+</div></section>
+
+<style>
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;font-weight:700;color:var(--grey);padding:0 12px 10px 0;border-bottom:3px solid var(--ink)}
+td{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:700;white-space:nowrap}
+td.d{white-space:nowrap;color:var(--grey)}
+td .w{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:#fff;background:var(--red);padding:1px 7px;border-radius:3px;vertical-align:1px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;white-space:normal}.stack td::before{content:attr(data-l);color:var(--grey);font-weight:600;font-size:13px}}
+</style>
+<section class="band" id="work" style="padding-top:0"><div class="wrap sec">
+<div><h2>Selected work</h2><p class="lead">Campaigns, contests and educational series from 2026.</p></div>
+<div class="tw"><table class="stack"><thead><tr><th>Brand</th><th>Project</th><th>Format</th><th>Date</th></tr></thead><tbody id="work-rows"></tbody></table></div>
+</div></section>
+
+<style>
+.bgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:3px solid var(--ink)}
+.b{padding:20px 20px 20px 0;border-bottom:1px solid var(--line)}
+.b:nth-child(odd){padding-right:28px;border-right:1px solid var(--line)}
+.b:nth-child(even){padding-left:28px}
+.b h3{font-size:20px;letter-spacing:-.01em}
+.b .t{font-size:13px;font-weight:700;color:var(--red);margin-top:4px}
+.b p{color:var(--grey);font-size:15px;margin-top:8px}
+@media(max-width:700px){.bgrid{grid-template-columns:1fr}.b:nth-child(odd){border-right:0;padding-right:0}.b:nth-child(even){padding-left:0}}
+</style>
+<section class="band" id="builds" style="padding-top:0"><div class="wrap sec">
+<div><h2>Builds</h2><p class="lead">Bots and data tools, built with GitHub Actions.</p></div>
+<div class="bgrid" id="bgrid"></div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;border-top:3px solid var(--ink)}
+.s{padding:20px 20px 20px 0;border-bottom:1px solid var(--line)}
+.s h3{font-size:18px;letter-spacing:-.01em}
+.s p{color:var(--grey);font-size:15px;margin-top:6px;padding-right:12px}
+.lang{margin-top:18px;font-size:15px}
+.lang b{color:var(--red)}
+</style>
+<section class="band" id="services" style="padding-top:0"><div class="wrap sec">
+<div><h2>Services</h2><p class="lead">Available for paid collaborations.</p></div>
+<div>
+<div class="svc">
+<div class="s"><h3>Content creation</h3><p>X threads, carousels, Reels, TikTok and screen-recorded tutorials.</p></div>
+<div class="s"><h3>Campaigns and UGC</h3><p>Launch and campaign content for exchanges, wallets and protocols.</p></div>
+<div class="s"><h3>Ambassador programs</h3><p>Community growth, creator program management and AMAs.</p></div>
+<div class="s"><h3>Bots and data pages</h3><p>Price bots, data cards and Telegram feeds for projects.</p></div>
+</div>
+<p class="lang"><b>Languages:</b> Roman Urdu, Urdu and English</p>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.contact h2{font-size:clamp(40px,6vw,72px)}
+.contact h2 span{color:var(--red)}
+.contact .lead{margin-top:16px;opacity:.75;max-width:40ch}
+.soc{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}
+.soc:first-child{border-top:3px solid var(--bg)}
+.soc .p{font-size:14px;opacity:.7}
+.soc .h{font-weight:700;font-size:17px;overflow-wrap:anywhere}
+.soc .act{display:flex;gap:6px}
+.soc a,.soc button{font:inherit;font-size:14px;font-weight:700;min-height:44px;min-width:60px;padding:0 14px;border:1px solid color-mix(in srgb,var(--bg) 40%,transparent);background:transparent;color:var(--bg);border-radius:4px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.soc a:hover,.soc button:hover,.soc a:focus-visible,.soc button:focus-visible{background:var(--red);border-color:var(--red);color:#fff;outline:none}
+footer{font-size:14px;color:var(--grey)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:460px){.soc{grid-template-columns:minmax(0,1fr) auto}.soc .p{grid-column:1/-1}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+<div><h2>Let's work together<span>.</span></h2><p class="lead">For campaigns, ambassador roles or a custom bot, send a DM on X.</p></div>
+<div id="socials"></div>
+</div></section>
+<footer class="band" style="padding-block:22px"><div class="wrap"><span>Whisper · Web3 content creator · Pakistan</span><span>Updated December 2026</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const exp=[
+['Sep 2026 – now',1,'Injective Ambassador','Injective','Daily educational content on Injective and $INJ in Roman Urdu and English. Became ambassador in about two weeks.'],
+['Oct 2026 – now',1,'Creator Program Manager & Ambassador','Bitget Wallet Pakistan','Manage the Pakistan creator program after joining as an ambassador and early card tester.'],
+['Aug 2026 – now',1,'Creator','Binance MENAP Creator Program','Monthly educational posts and Reels for Pakistan on Earn, Binance Card, P2P, Lite Loans and campaigns like Qafila.'],
+['Oct 2026 – now',1,'Founder','INJ Pulse','Independent page that turns Injective onchain data into simple, daily data cards.'],
+['Until Sep 2026',0,'Ambassador','BingX South Asia','Promoted campaigns and community AMAs for the South Asia region.'],
+['Earlier',0,'Ambassador','Xplabs','Community ambassador role.']
+];
+document.getElementById('tl').innerHTML=exp.map(([w,n,t,o,d])=>`<div class="row"><span class="when${n?' now':''}">${esc(w)}</span><div><h3>${esc(t)}</h3><p class="org">${esc(o)}</p><p>${esc(d)}</p></div></div>`).join('');
+
+const ach=[
+['1st','Overall winner, $INJ Squad Challenge S2','176.3 points. Also 2nd, 3rd and 4th in weeks 1–3.'],
+['Top 3','Injective Zealy leaderboard','Ranked in the top three on Injective’s community quest board.'],
+['Winner','#ShopWithInjective video contest','One of five winners, Nov 2026.'],
+['Winner','Bitget Wallet 100M celebration event','July 2026.'],
+['2 weeks','Became Injective Ambassador fast','Reached ambassador status in about two weeks; official on Sep 12, 2026.'],
+['Followed','Recognised by Injective on X','Injective’s official account follows me and has reposted my content.']
+];
+document.getElementById('ach').innerHTML=ach.map(([k,t,d])=>`<div class="a"><div class="k">${esc(k)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
+
+const months=[['Aug',0,9604],['Sep',111507,27014],['Oct',101025,37723],['Nov',104768,null]];
+const max=111507;
+document.getElementById('months').innerHTML=months.map(([m,a,b])=>`<div class="mrow"><span class="m">${m}</span><div class="bars">
+<div class="bar"><i style="width:${a/max*100}%"></i><em>${a?a.toLocaleString('en-US'):'—'}</em></div>
+<div class="bar b"><i style="width:${(b||0)/max*100}%"></i><em>${b?b.toLocaleString('en-US'):'not logged'}</em></div></div></div>`).join('');
+
+const work=[
+['Injective','#ShopWithInjective: Bitrefill checkout paid with INJ','Video',1,'Nov 2026'],
+['Injective','Academy Creator Campaign: staking, $INJC, onchain transfers','Threads, video',0,'Oct–Nov 2026'],
+['Injective','Interview with the builder of TxTranslator','Interview',0,'Sep 2026'],
+['Binance','Qafila 2026: six-part daily explainer series','Reels, X, TikTok',0,'Oct 2026'],
+['Binance','Creator Challenge #008 (SAFU) and #009 (BBW Suitcase)','Carousel, video',0,'Nov 2026'],
+['Binance','Agentic Wallet: prediction markets','X post',0,'Dec 2026'],
+['Bitget Wallet','Frontier Traders $50K USDC Solana campaign','Reel',0,'Dec 2026'],
+['Bitget Wallet','Elysium access tutorial','Tutorial, voiceover',0,'Nov 2026'],
+['BNB Chain','Set and Earn: built an ERC-8004 agent','Build',0,'Oct–Nov 2026'],
+['NEAR','NEAR Hackathon: Investment Thesis dashboard','Build',0,'Nov 2026']
+];
+document.getElementById('work-rows').innerHTML=work.map(([b,p,f,w,d])=>`<tr><td data-l="Brand">${esc(b)}</td><td data-l="Project">${esc(p)}${w?'<span class="w">Winner</span>':''}</td><td data-l="Format">${esc(f)}</td><td class="d" data-l="Date">${esc(d)}</td></tr>`).join('');
+
+const builds=[
+['INJ Pulse','Data cards bot','Turns Injective onchain data into image cards, delivered to Telegram and published on X.'],
+['Injective X Recap Bot','AI summaries','Collects official Injective posts and sends daily Roman Urdu and weekly English summaries.'],
+['WhisperGrid','ERC-8004 agent','Agent #2669 on BSC testnet running scheduled grid trades, listed on HelloFugu.'],
+['NEAR Pulse','Data dashboard','Investment Thesis dashboard for the NEAR Hackathon.']
+];
+document.getElementById('bgrid').innerHTML=builds.map(([t,k,d])=>`<div class="b"><h3>${esc(t)}</h3><p class="t">${esc(k)}</p><p>${esc(d)}</p></div>`).join('');
+
+const socials=[
+['X','@Whisper__7','https://x.com/Whisper__7'],
+['Instagram','@whisper___7','https://www.instagram.com/whisper___7'],
+['Telegram','Whisper Lounge','https://t.me/Whisper_loungee'],
+['CoinMarketCap','Whisper__7','https://coinmarketcap.com/community/profile/Whisper__7/'],
+['Discord','whisper__7','']
+];
+const sEl=document.getElementById('socials');
+sEl.innerHTML=socials.map(([p,h,u],i)=>`<div class="soc"><span class="p">${esc(p)}</span><span class="h">${esc(h)}</span><span class="act">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Open</a>`:''}<button type="button" id="cp-${i}" data-v="${esc(u||h)}">Copy</button></span></div>`).join('');
+sEl.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied'}catch(_){b.textContent='Select'}setTimeout(()=>{b.textContent='Copy'},1500)});
+}
+</script>
+</body>
+</html>
